@@ -1,0 +1,4 @@
+/* Main Style Bundle */
+@import './src/styles/variables.css';
+@import './src/styles/hero.css';
+@import './src/styles/sections.css';

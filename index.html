@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-MEP</title>
+  <link rel="icon" type="image/png" href="/logo/logo.png" />
+  <link rel="shortcut icon" type="image/png" href="/logo/logo.png" />
+  <link rel="apple-touch-icon" href="/logo/logo.png" />
+  <meta name="description" content="E-MEP Services specializes in top-tier Mechanical, Electrical, Plumbing, and Firefighting engineering solutions, BIM design, and electromechanical contracting." />
+  
+  <!-- Google Fonts: Inter, Cairo, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="theme-dark lang-en">
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="navbar">
+    <div class="header-container">
+      <div class="brand-logo-link" data-scroll="#hero">
+        <div class="header-logo-badge">
+          <img src="./logo/logo.png" alt="E-MEP Services Logo" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">E-MEP</span>
+          <span class="brand-sub">M . E . P Service</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><span class="nav-link active" data-scroll="#hero" data-i18n="nav_home">Home</span></li>
+          <li><span class="nav-link" data-scroll="#about" data-i18n="nav_about">About Us</span></li>
+          <li><span class="nav-link" data-scroll="#services" data-i18n="nav_services">Services</span></li>
+          <li><span class="nav-link" data-scroll="#bim" data-i18n="nav_bim">BIM Technology</span></li>
+          <li><span class="nav-link" data-scroll="#projects" data-i18n="nav_projects">Projects</span></li>
+          <li><span class="nav-link" data-scroll="#contact" data-i18n="nav_contact">Contact Us</span></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Switcher Button -->
+        <button id="langToggleBtn" class="lang-btn" aria-label="Toggle Language">
+          <i class="fa-solid fa-globe"></i>
+          <span id="langText">العربية</span>
+        </button>
+
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Pinned Scroll-Lock Hero Section (185-Frame Animation) -->
+  <div class="hero-track" id="heroTrack">
+    <section class="hero-sticky" id="hero">
+      <!-- 185-Frame Background Canvas -->
+      <div class="canvas-container">
+        <canvas id="heroCanvas"></canvas>
+        <div class="canvas-overlay"></div>
+      </div>
+
+      <!-- CENTERED LOGO WITH CONTACT CTA BUTTON -->
+      <div class="hero-centered-logo-overlay">
+        <div class="hero-logo-white-glass">
+          <img src="./logo/logo.png" alt="E-MEP Services Logo" class="hero-pure-logo" />
+        </div>
+
+        <!-- Request Access / Contact Us CTA Button -->
+        <button class="hero-cta-btn btn btn-primary" data-scroll="#contact">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span data-i18n="hero_btn_contact">Contact Us / Request Access</span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Section 2: About E-MEP Services -->
+  <section class="about-section section-padding" id="about">
+    <div class="container">
+      <div class="grid grid-2 align-center">
+        <div class="about-image-column">
+          <div class="brand-showcase-box glass-panel white-logo-bg">
+            <img src="./logo/logo.png" alt="E-MEP Services" class="about-logo-hero" />
+            <div class="badge-tag">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span data-i18n="about_tag">Founded in 2019 • High Standard MEP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-column">
+          <div class="section-tag">
+            <span data-i18n="about_section_tag">WHO WE ARE</span>
+          </div>
+          <h2 class="section-title" data-i18n="about_title">
+            Recognized Excellence in Electromechanical Contracting
+          </h2>
+          <p class="section-desc" data-i18n="about_desc1">
+            Founded in 2019, backed with profound experience in the field of MEP engineering, <strong>E-MEP</strong> has established a recognized standard of contribution in the construction industry across Egypt and the region.
+          </p>
+          <p class="section-desc" data-i18n="about_desc2">
+            Built on our founding pillars — <em>Integrity, Honesty, Authenticity, and Devotion</em> — E-MEP has earned high praise from clients and success partners. We are in constant pursuit to thrive, exceed expectations, and embrace technological advancements in HVAC, Plumbing, Electrical, Firefighting, and Low Current systems.
+          </p>
+
+          <div class="about-features-list">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-fan"></i></div>
+              <div class="feature-info">
+                <h4 data-i18n="feat_hvac_title">HVAC & Mechanical</h4>
+                <p data-i18n="feat_hvac_desc">Chilled water, VRF systems, ventilation & ducting design.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div class="feature-info">
+                <h4 data-i18n="feat_elec_title">Electrical & Power</h4>
+                <p data-i18n="feat_elec_desc">High/low voltage, generators, lighting & automation.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+              <div class="feature-info">
+                <h4 data-i18n="feat_plumb_title">Plumbing & Infrastructure</h4>
+                <p data-i18n="feat_plumb_desc">Water supply, drainage networks & water treatment.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+              <div class="feature-info">
+                <h4 data-i18n="feat_fire_title">Firefighting Systems</h4>
+                <p data-i18n="feat_fire_desc">Sprinkler systems, fire pumps & alarm integration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Company Pillars Grid: Mission, Vision, Values -->
+      <div class="pillars-grid">
+        <div class="pillar-card glass-panel">
+          <div class="pillar-icon red-glow"><i class="fa-solid fa-bullseye"></i></div>
+          <h3 data-i18n="mission_title">Our Mission</h3>
+          <p data-i18n="mission_desc">Pursuing regionally recognized existence as a major contributor in electromechanical engineering across all building types, delivering significant value by adopting new trends and challenging conventional practices.</p>
+        </div>
+
+        <div class="pillar-card glass-panel">
+          <div class="pillar-icon red-glow"><i class="fa-solid fa-eye"></i></div>
+          <h3 data-i18n="vision_title">Our Vision</h3>
+          <p data-i18n="vision_desc">Aspiring to be a highly competitive electromechanical contractor in the Middle East, customer-focused, authentic, and sustaining rapid growth parallel with continuous investment in our team members.</p>
+        </div>
+
+        <div class="pillar-card glass-panel">
+          <div class="pillar-icon red-glow"><i class="fa-solid fa-gem"></i></div>
+          <h3 data-i18n="values_title">Core Values</h3>
+          <p data-i18n="values_desc">We profoundly believe in Integrity, Honesty, Authenticity, and Devotion as the concrete foundation for our business model.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 3: Core MEP Services Grid -->
+  <!-- Section 3: Empowering MEP Engineers (Our Expertise) -->
+  <section class="services-section section-padding bg-darker" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag"><span data-i18n="services_tag">EMPOWERING MEP ENGINEERS</span></div>
+        <h2 class="section-title" data-i18n="services_title">Empowering MEP Engineers</h2>
+        <p class="section-subtitle" data-i18n="services_subtitle">Endra is the purpose-built platform for the engineers who make our buildings breathe, light up and stay safe.</p>
+      </div>
+
+      <div class="expertise-grid">
+        <!-- 1. Fire Alarm Systems (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/fire-alarm.png" alt="Fire alarm systems" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/fire-alarm.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_1_title">Fire alarm systems</h3>
+            <p class="expertise-desc" data-i18n="exp_1_desc">Your all-in-one engine for shop drawings, riser diagrams, and voltage drop calculations.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 2. Electrical Systems (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/electrical.png" alt="Electrical systems" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/electrical.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_2_title">Electrical systems</h3>
+            <p class="expertise-desc" data-i18n="exp_2_desc">Wire circuits, size cables, and export schedules automatically.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 3. Containments & Conduits (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/containments.png" alt="Containments & Conduits" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/containments.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_3_title">Containments & Conduits</h3>
+            <p class="expertise-desc" data-i18n="exp_3_desc">Instantly generate detailed 3D models for all electrical and safety support systems.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 4. Lighting Systems (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/lighting.png" alt="Lighting systems" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/lighting.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_4_title">Lighting systems</h3>
+            <p class="expertise-desc" data-i18n="exp_4_desc">Generate instant lighting concepts with integrated 2D/3D modeling and automated calculations.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 5. HVAC Systems (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/hvac.png" alt="HVAC systems" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/hvac.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_5_title">HVAC systems</h3>
+            <p class="expertise-desc" data-i18n="exp_5_desc">Advanced airflow simulation, duct sizing, thermal load analysis, and 3D equipment design.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 6. Plumbing & Sprinkler Systems (Live) -->
+        <div class="expertise-card">
+          <div class="expertise-media">
+            <img src="./assets/expertise/plumbing.png" alt="Plumbing & Sprinkler systems" class="expertise-img" />
+            <canvas class="expertise-canvas" data-media-src="./assets/expertise/plumbing.dat"></canvas>
+            <div class="expertise-overlay"></div>
+          </div>
+          <div class="expertise-content">
+            <div class="expertise-badge badge-live">
+              <span class="badge-dot"></span>
+              <span data-i18n="badge_live">Live</span>
+            </div>
+            <h3 class="expertise-title" data-i18n="exp_6_title">Plumbing & Sprinkler systems</h3>
+            <p class="expertise-desc" data-i18n="exp_6_desc">Automated hydraulic calculations, pipe routing, slope detection, and pump sizing.</p>
+            <span data-scroll="#contact" class="expertise-link" data-i18n="btn_learn_more">Learn more &rarr;</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: BIM & 3D Engineering Advantage -->
+  <section class="bim-section section-padding" id="bim">
+    <div class="container">
+      <div class="glass-panel bim-banner-card">
+        <div class="grid grid-2 align-center">
+          <div class="bim-content">
+            <div class="section-tag"><span data-i18n="bim_tag">3D DIGITAL ENGINEERING</span></div>
+            <h2 class="section-title" data-i18n="bim_title">Precision BIM Modeling & Clash-Free Execution</h2>
+            <p class="section-desc" data-i18n="bim_desc">
+              We leverage cutting-edge Autodesk Revit & Navisworks technology to build full 3D digital twins of all electromechanical installations before physical site construction.
+            </p>
+            <div class="bim-checklist">
+              <div class="check-item"><i class="fa-solid fa-circle-check"></i> <span data-i18n="bim_c1">Zero spatial clashes between HVAC ducts, pipes, and electrical trays.</span></div>
+              <div class="check-item"><i class="fa-solid fa-circle-check"></i> <span data-i18n="bim_c2">Exact Bill of Quantities (BOQ) reducing material waste.</span></div>
+              <div class="check-item"><i class="fa-solid fa-circle-check"></i> <span data-i18n="bim_c3">Accelerated project delivery schedules.</span></div>
+            </div>
+          </div>
+          <div class="bim-visual">
+            <div class="bim-frame-preview">
+              <img src="./Animated background images/ezgif-frame-185.jpg" alt="BIM Revit Engineering" class="bim-image" />
+              <div class="bim-badge-overlay">
+                <i class="fa-solid fa-vr-cardboard"></i>
+                <span>Revit 3D Integrated</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Projects Showcase (Real Portfolio) -->
+  <section class="projects-section section-padding bg-darker" id="projects">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag"><span data-i18n="projects_tag">PORTFOLIO</span></div>
+        <h2 class="section-title" data-i18n="projects_title">Featured Engineering Projects</h2>
+        <p class="section-subtitle" data-i18n="projects_subtitle">Discover our real landmark electromechanical installations across premier commercial, retail, dining, and showroom brands.</p>
+      </div>
+
+      <!-- Portfolio Category Filter Tabs -->
+      <div class="projects-filter-bar">
+        <button class="project-filter-btn active" data-filter="all">
+          <i class="fa-solid fa-border-all"></i> <span data-i18n="filter_all">All Projects</span>
+        </button>
+        <button class="project-filter-btn" data-filter="retail">
+          <i class="fa-solid fa-bag-shopping"></i> <span data-i18n="filter_retail">Retail & Fashion</span>
+        </button>
+        <button class="project-filter-btn" data-filter="dining">
+          <i class="fa-solid fa-utensils"></i> <span data-i18n="filter_dining">Dining & Cafes</span>
+        </button>
+        <button class="project-filter-btn" data-filter="showrooms">
+          <i class="fa-solid fa-car"></i> <span data-i18n="filter_showrooms">Showrooms & Tech</span>
+        </button>
+      </div>
+
+      <!-- White Backdrop Brand Logos Marquee Ticker -->
+      <div class="brand-ticker-wrapper">
+        <div class="brand-ticker-track" id="brandTickerTrack">
+          <!-- Dynamically injected by src/modules/projects.js -->
+        </div>
+      </div>
+
+      <!-- Dynamic Real Projects Grid -->
+      <div class="projects-grid" id="projectsContainer">
+        <!-- Rendered dynamically by src/modules/projects.js -->
+      </div>
+
+      <!-- Load More / Show More Projects Button -->
+      <div class="projects-load-more-wrap" id="projectsLoadMoreWrap">
+        <button class="btn btn-primary load-more-btn" id="loadMoreProjectsBtn">
+          <i class="fa-solid fa-chevron-down" id="loadMoreIcon"></i>
+          <span id="loadMoreBtnText" data-i18n="btn_show_more">Show More Projects</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Contact Us (Direct Mail & WhatsApp - No Prices) -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="grid grid-2 gap-xl">
+        
+        <!-- Contact Info Box -->
+        <div class="contact-info-col">
+          <div class="section-tag"><span data-i18n="contact_tag">GET IN TOUCH</span></div>
+          <h2 class="section-title" data-i18n="contact_title">Let's Discuss Your Project Requirements</h2>
+          <p class="section-desc" data-i18n="contact_desc">
+            Contact our engineering team directly via Email or WhatsApp. We are ready to review your project blueprints and provide professional technical consultation.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-card glass-panel" data-action="email">
+              <div class="channel-icon red-glow"><i class="fa-solid fa-envelope"></i></div>
+              <div class="channel-text">
+                <span class="channel-label" data-i18n="channel_email_label">Official Email</span>
+                <span class="channel-value">Info@emep-egy.com</span>
+              </div>
+            </div>
+
+            <div class="channel-card glass-panel green-hover" data-action="wa">
+              <div class="channel-icon whatsapp-glow"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="channel-text">
+                <span class="channel-label" data-i18n="channel_whatsapp_label">WhatsApp Support</span>
+                <span class="channel-value" data-i18n="channel_whatsapp_val">01111079467 / 01030834372</span>
+              </div>
+            </div>
+
+            <div class="channel-card glass-panel" data-action="phone">
+              <div class="channel-icon red-glow"><i class="fa-solid fa-phone"></i></div>
+              <div class="channel-text">
+                <span class="channel-label" data-i18n="channel_phone_label">Direct Lines</span>
+                <span class="channel-value" data-i18n="channel_phone_val">01111079467 / 01030834372</span>
+              </div>
+            </div>
+
+            <div class="channel-card glass-panel">
+              <div class="channel-icon red-glow"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="channel-text">
+                <span class="channel-label" data-i18n="channel_address_label">Headquarters Address</span>
+                <span class="channel-value" data-i18n="channel_address_val">Villa 81, H, Gardenia Heights, Fifth Settlement, New Cairo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Inquiry Form -->
+        <div class="contact-form-col">
+          <div class="glass-panel contact-form-card">
+            <h3 data-i18n="form_heading">Send Direct Technical Inquiry</h3>
+            <p class="form-sub" data-i18n="form_sub">Fill in your details below and choose to send via Email or WhatsApp.</p>
+
+            <form id="contactForm" onsubmit="return false;">
+              <div class="form-group">
+                <label for="userName" data-i18n="lbl_name">Full Name / Company Name</label>
+                <input type="text" id="userName" required placeholder="e.g. John Doe / Contracting Co." />
+              </div>
+
+              <div class="form-group">
+                <label for="userEmail" data-i18n="lbl_email">Email Address</label>
+                <input type="email" id="userEmail" required placeholder="name@company.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="serviceType" data-i18n="lbl_service">Selected MEP Service</label>
+                <select id="serviceType">
+                  <option value="All MEP Scope">Full MEP Turnkey Scope</option>
+                  <option value="HVAC Systems">Mechanical & HVAC Systems</option>
+                  <option value="Electrical Systems">Electrical & Power Systems</option>
+                  <option value="Plumbing & Piping">Plumbing & Infrastructure</option>
+                  <option value="Firefighting Systems">Firefighting & Life Safety</option>
+                  <option value="BIM 3D Modeling">BIM & Shop Drawings</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage" data-i18n="lbl_message">Project Details / Message</label>
+                <textarea id="userMessage" rows="4" required placeholder="Describe your project scope, location, and requirements..."></textarea>
+              </div>
+
+              <div class="form-actions-row">
+                <button type="button" id="sendEmailBtn" class="btn btn-primary">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  <span data-i18n="btn_send_email">Send via Email</span>
+                </button>
+                <button type="button" id="sendWaBtn" class="btn btn-whatsapp">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span data-i18n="btn_send_wa">Send via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top grid grid-4">
+        <div class="footer-brand-col">
+          <div class="footer-logo-badge">
+            <img src="./logo/logo.png" alt="E-MEP Logo" class="footer-logo" />
+          </div>
+          <p class="footer-bio" data-i18n="footer_bio">
+            E-MEP Services delivers high-precision Mechanical, Electrical, Plumbing, and Firefighting engineering and contracting solutions.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 data-i18n="footer_col_links">Quick Links</h4>
+          <ul>
+            <li><span data-scroll="#hero" class="footer-nav-item" data-i18n="nav_home">Home</span></li>
+            <li><span data-scroll="#about" class="footer-nav-item" data-i18n="nav_about">About Us</span></li>
+            <li><span data-scroll="#services" class="footer-nav-item" data-i18n="nav_services">Services</span></li>
+            <li><span data-scroll="#projects" class="footer-nav-item" data-i18n="nav_projects">Projects</span></li>
+            <li><span data-scroll="#contact" class="footer-nav-item" data-i18n="nav_contact">Contact Us</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-services-col">
+          <h4 data-i18n="footer_col_services">MEP Services</h4>
+          <ul>
+            <li data-i18n="service_1_title">Mechanical & HVAC</li>
+            <li data-i18n="service_2_title">Electrical Systems</li>
+            <li data-i18n="service_3_title">Plumbing Networks</li>
+            <li data-i18n="service_4_title">Firefighting Protection</li>
+            <li data-i18n="service_5_title">BIM 3D Modeling</li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h4 data-i18n="footer_col_contact">Contact Info</h4>
+          <p><i class="fa-solid fa-envelope red-text"></i> Info@emep-egy.com</p>
+          <p><i class="fa-brands fa-whatsapp whatsapp-text"></i> 01111079467 / 01030834372</p>
+          <p><i class="fa-solid fa-location-dot red-text"></i> Villa 81, H, Gardenia Heights, New Cairo</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 E-MEP Services. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
