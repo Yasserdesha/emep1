@@ -17,7 +17,6 @@
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   
-  <link rel="stylesheet" href="./style.css" />
   <style>
     .error-page-wrapper {
       min-height: 100vh;
@@ -82,6 +81,9 @@
       flex-wrap: wrap;
     }
   </style>
+  <script type="module" crossorigin src="/assets/notFound-BypObrlM.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/i18n-JhGWht07.js">
+  <link rel="stylesheet" crossorigin href="/assets/i18n-6VZ-2MDm.css">
 </head>
 <body class="theme-dark lang-en">
 
@@ -90,7 +92,7 @@
     <div class="header-container">
       <a href="./index.html" class="brand-logo-link">
         <div class="header-logo-badge">
-          <img src="./logo/logo.png" alt="E-MEP Services Logo" class="brand-logo" />
+          <img src="/assets/logo-DsGDMbdy.png" alt="E-MEP Services Logo" class="brand-logo" />
         </div>
         <div class="brand-text">
           <span class="brand-name">E-MEP</span>
@@ -137,33 +139,5 @@
     </div>
   </main>
 
-  <script type="module">
-    import { translations, updateLanguage } from './src/modules/i18n.js';
-
-    // Extend 404 specific translation keys
-    translations.en.err_title = "Page Not Found";
-    translations.en.err_desc = "The requested page or resource could not be found. It may have been moved, renamed, or is temporarily unavailable.";
-    translations.en.err_btn_home = "Return to Homepage";
-    translations.en.err_btn_support = "Contact Technical Support";
-
-    translations.ar.err_title = "الصفحة غير موجودة (404)";
-    translations.ar.err_desc = "عذراً، الصفحة المطلوبة غير موجودة أو تم نقلها أو تغيير عنوانها الإلكتروني.";
-    translations.ar.err_btn_home = "العودة للصفحة الرئيسية";
-    translations.ar.err_btn_support = "التواصل مع الدعم الفني";
-
-    document.addEventListener('DOMContentLoaded', () => {
-      let currentLang = 'en';
-      const langBtn = document.getElementById('langToggleBtn');
-
-      if (langBtn) {
-        langBtn.addEventListener('click', () => {
-          currentLang = currentLang === 'en' ? 'ar' : 'en';
-          updateLanguage(currentLang);
-        });
-      }
-
-      updateLanguage('en');
-    });
-  </script>
 </body>
 </html>
